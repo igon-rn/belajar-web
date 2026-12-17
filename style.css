@@ -1,0 +1,65 @@
+/* Mengatur tampilan seleruh halaman */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f9;
+    color: #333333;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Mempercantik bagian kepala (Header) */
+header {
+    background-color: #2563eb;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Memberi jarak & kotak putih untuk setiap Section */
+section {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* Mempercantik tombol Kirim Peran */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Menggunakan Flexbox untuk menyusun daftar target ke samping */
+.target-list {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.target-list li {
+    background-color: #eff6ff;
+    color: #1e40af;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* Efek saat mouse menyentuh tombol */
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Merapikan bagian Footer */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
